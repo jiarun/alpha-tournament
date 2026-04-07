@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+*.jar
+*.war
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Secrets
+*.env
+application-local.yml
